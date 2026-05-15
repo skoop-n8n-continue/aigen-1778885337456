@@ -1,0 +1,326 @@
+{
+  "app_id": "aigen-1778885337456",
+  "document_version": 1,
+  "sections": {
+    "storefront": {
+      "restaurant_name": {
+        "type": "text",
+        "label": "Restaurant Name",
+        "value": "FLAME & FORK"
+      },
+      "tagline": {
+        "type": "text",
+        "label": "Tagline",
+        "value": "Craft Burgers & Bold Flavors"
+      },
+      "logo": {
+        "type": "file",
+        "label": "Restaurant Logo",
+        "value": "assets/logo_p9k2m3.png",
+        "meta": {
+          "accepted_formats": ["png", "jpg", "svg"],
+          "path": "assets/"
+        }
+      }
+    },
+    "app_settings": {
+      "primary_color": {
+        "type": "color",
+        "label": "Primary Color",
+        "value": "#C41E3A"
+      },
+      "secondary_color": {
+        "type": "color",
+        "label": "Secondary Color",
+        "value": "#F4A460"
+      },
+      "accent_color": {
+        "type": "color",
+        "label": "Accent Color",
+        "value": "#2C3E50"
+      },
+      "background_color": {
+        "type": "color",
+        "label": "Background Color",
+        "value": "#1A1A1A"
+      },
+      "text_color": {
+        "type": "color",
+        "label": "Text Color",
+        "value": "#FFFFFF"
+      }
+    },
+    "menu_categories": {
+      "type": "collection",
+      "label": "Menu Categories",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Category Name"
+        }
+      },
+      "value": [
+        {
+          "id": "cat_b1c2d3",
+          "name": "Signature Burgers"
+        },
+        {
+          "id": "cat_e4f5g6",
+          "name": "Sides"
+        },
+        {
+          "id": "cat_h7i8j9",
+          "name": "Drinks"
+        }
+      ]
+    },
+    "menu_items": {
+      "type": "collection",
+      "label": "Menu Items",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Item Name"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        },
+        "price": {
+          "type": "number",
+          "label": "Price",
+          "meta": {
+            "format": "currency"
+          }
+        },
+        "category": {
+          "type": "linked",
+          "label": "Category",
+          "meta": {
+            "collection": "menu_categories",
+            "display_field": "name"
+          }
+        },
+        "thumbnail": {
+          "type": "file",
+          "label": "Item Image",
+          "meta": {
+            "accepted_formats": ["jpg", "png", "webp"],
+            "path": "assets/menu/"
+          }
+        }
+      },
+      "value": [
+        {
+          "id": "item_k1l2m3",
+          "name": "Classic Smokehouse",
+          "description": "Smoked beef, aged cheddar, crispy onions, BBQ sauce",
+          "price": 13.99,
+          "category": "cat_b1c2d3",
+          "thumbnail": "assets/menu/item_k1l2m3_thumb_n4o5p6.jpg"
+        },
+        {
+          "id": "item_q7r8s9",
+          "name": "Spicy Jalapeño Crunch",
+          "description": "Pepper jack, fresh jalapeños, chipotle aioli, fried onions",
+          "price": 14.49,
+          "category": "cat_b1c2d3",
+          "thumbnail": "assets/menu/item_q7r8s9_thumb_t1u2v3.jpg"
+        },
+        {
+          "id": "item_w4x5y6",
+          "name": "Mushroom Swiss Melt",
+          "description": "Sautéed mushrooms, Swiss cheese, garlic herb aioli",
+          "price": 14.99,
+          "category": "cat_b1c2d3",
+          "thumbnail": "assets/menu/item_w4x5y6_thumb_z7a8b9.jpg"
+        },
+        {
+          "id": "item_c1d2e3",
+          "name": "Truffle Parmesan Fries",
+          "description": "Hand-cut fries tossed with truffle oil and aged parmesan",
+          "price": 6.99,
+          "category": "cat_e4f5g6",
+          "thumbnail": "assets/menu/item_c1d2e3_thumb_f4g5h6.jpg"
+        },
+        {
+          "id": "item_i7j8k9",
+          "name": "Crispy Onion Rings",
+          "description": "Beer-battered sweet onions with spicy dipping sauce",
+          "price": 7.49,
+          "category": "cat_e4f5g6",
+          "thumbnail": "assets/menu/item_i7j8k9_thumb_l1m2n3.jpg"
+        },
+        {
+          "id": "item_o4p5q6",
+          "name": "Craft Root Beer",
+          "description": "House-made root beer with vanilla bean",
+          "price": 4.49,
+          "category": "cat_h7i8j9",
+          "thumbnail": "assets/menu/item_o4p5q6_thumb_r7s8t9.jpg"
+        },
+        {
+          "id": "item_u1v2w3",
+          "name": "Fresh Lemonade",
+          "description": "Made with real lemons and mint",
+          "price": 4.29,
+          "category": "cat_h7i8j9",
+          "thumbnail": "assets/menu/item_u1v2w3_thumb_x4y5z6.jpg"
+        }
+      ]
+    },
+    "daily_specials": {
+      "type": "collection",
+      "label": "Daily Specials",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Special Name"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        },
+        "price": {
+          "type": "number",
+          "label": "Special Price",
+          "meta": {
+            "format": "currency"
+          }
+        },
+        "badge_text": {
+          "type": "text",
+          "label": "Badge Text"
+        }
+      },
+      "value": [
+        {
+          "id": "spec_a1b2c3",
+          "name": "Bacon Bourbon Burger",
+          "description": "House-smoked bacon, bourbon glaze, aged cheddar",
+          "price": 15.99,
+          "badge_text": "TODAY ONLY"
+        },
+        {
+          "id": "spec_d4e5f6",
+          "name": "Avocado BLT Burger",
+          "description": "Grilled avocado, thick-cut bacon, roasted tomato",
+          "price": 14.99,
+          "badge_text": "CHEF'S PICK"
+        }
+      ]
+    },
+    "lunch_combos": {
+      "type": "collection",
+      "label": "Lunch Rush Combos",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Combo Name"
+        },
+        "includes": {
+          "type": "textarea",
+          "label": "Includes"
+        },
+        "price": {
+          "type": "number",
+          "label": "Combo Price",
+          "meta": {
+            "format": "currency"
+          }
+        },
+        "savings": {
+          "type": "text",
+          "label": "Savings Text"
+        }
+      },
+      "value": [
+        {
+          "id": "combo_g7h8i9",
+          "name": "The Classic Combo",
+          "includes": "Signature Burger + Fries + Drink",
+          "price": 17.99,
+          "savings": "Save $3.48"
+        },
+        {
+          "id": "combo_j1k2l3",
+          "name": "Spicy Crunch Combo",
+          "includes": "Jalapeño Burger + Onion Rings + Drink",
+          "price": 18.99,
+          "savings": "Save $3.98"
+        },
+        {
+          "id": "combo_m4n5o6",
+          "name": "Mushroom Melt Combo",
+          "includes": "Mushroom Swiss + Truffle Fries + Drink",
+          "price": 19.99,
+          "savings": "Save $4.48"
+        }
+      ]
+    },
+    "late_night_items": {
+      "type": "collection",
+      "label": "Late Night Menu",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Item Name"
+        },
+        "price": {
+          "type": "number",
+          "label": "Price",
+          "meta": {
+            "format": "currency"
+          }
+        }
+      },
+      "value": [
+        {
+          "id": "late_p7q8r9",
+          "name": "Classic Smokehouse",
+          "price": 13.99
+        },
+        {
+          "id": "late_s1t2u3",
+          "name": "Spicy Jalapeño Crunch",
+          "price": 14.49
+        },
+        {
+          "id": "late_v4w5x6",
+          "name": "Truffle Parmesan Fries",
+          "price": 6.99
+        },
+        {
+          "id": "late_y7z8a9",
+          "name": "Crispy Onion Rings",
+          "price": 7.49
+        },
+        {
+          "id": "late_b1c2d3",
+          "name": "Craft Root Beer",
+          "price": 4.49
+        }
+      ]
+    }
+  }
+}
